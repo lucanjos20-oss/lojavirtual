@@ -1,4 +1,4 @@
 # lojavirtual
 
 aula testando github
-2
+Texto alterado via github web.
