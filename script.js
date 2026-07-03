@@ -1,0 +1,1 @@
+console.log("Alterando pelo repositorio loja2");
